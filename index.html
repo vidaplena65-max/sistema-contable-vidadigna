@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NotiDipurdu | Centro Digital de Emisora</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div>
+        <p class="chip">Emisora radial NotiDipurdu</p>
+        <h1>Software de operación y conexión con redes sociales</h1>
+        <p>
+          Gestiona tu programación, transmite en vivo y abre Facebook, YouTube y TikTok desde un solo panel.
+        </p>
+      </div>
+      <div class="hero-actions">
+        <a id="btnStream" class="btn primary" href="#" target="_blank" rel="noopener noreferrer">▶ Escuchar transmisión</a>
+        <button id="btnCopy" class="btn ghost">Copiar enlaces sociales</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="card grid-3">
+        <article>
+          <h2>Facebook</h2>
+          <p>Publica noticias y comparte el programa diario.</p>
+          <a id="facebookLink" class="btn" target="_blank" rel="noopener noreferrer">Abrir Facebook</a>
+        </article>
+        <article>
+          <h2>YouTube</h2>
+          <p>Monitorea visualizaciones y abre tu canal en vivo.</p>
+          <a id="youtubeLink" class="btn" target="_blank" rel="noopener noreferrer">Abrir YouTube</a>
+        </article>
+        <article>
+          <h2>TikTok</h2>
+          <p>Accede rápido a clips virales y directos.</p>
+          <a id="tiktokLink" class="btn" target="_blank" rel="noopener noreferrer">Abrir TikTok</a>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2>Programación de hoy</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Hora</th>
+              <th>Programa</th>
+              <th>Conductor</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody id="scheduleBody"></tbody>
+        </table>
+      </section>
+
+      <section class="card embed-layout">
+        <article>
+          <h3>Video destacado (YouTube)</h3>
+          <iframe
+            id="youtubeEmbed"
+            src=""
+            title="Video en YouTube"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </article>
+        <article>
+          <h3>Feed social (TikTok)</h3>
+          <iframe
+            id="tiktokEmbed"
+            src=""
+            title="Feed TikTok"
+            loading="lazy"
+          ></iframe>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <small>NotiDipurdu · Panel digital de radio · v1.0</small>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
